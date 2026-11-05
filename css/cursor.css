@@ -1,0 +1,11 @@
+#cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 10px;
+    height: 40px;
+    border-radius: 25%;
+    background-color: hsl(12, 43%, 52%);
+    box-shadow: 0 0 10px rgba(186, 11, 11, 0.784);
+    z-index: 999;
+}
