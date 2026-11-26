@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-
+        width, initial-scale=1.0">
+
+        {% load static %}
+        <link rel="stylesheet" href="{% static 'css/pokeapi.css' %}">
+        <title>...</title>
+    </head>
+    <body>
+        <header>
+        <nav>
+        <ul>
+        <li><a href="{% url 'home' %}">Home</a></li>
+        <!-- Add all other pages from your menu -->
+        </ul>
+        </nav>
+        </header>
+        <main>
+        <h1>Pokemon</h1>
+        <!-- Search area -->
+        <form id="searchForm">
+        <input id="queryInput" type="text"
+        placeholder="Search...">
+        <button id="searchBtn"
+        type="submit">Search</button>
+        </form>
+        <!-- Status area -->
+        <p id="status" aria-live="polite"></p>
+        <!-- Results area -->
+        <div id="results"></div>
+        </main>
+        <footer>...</footer>
+        <script src="{% static 'js/pokeapi.js'%}"></script>
+    </body>
+</html>

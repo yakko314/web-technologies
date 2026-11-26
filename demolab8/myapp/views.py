@@ -22,3 +22,6 @@ def login_view(request):
 
 def register_view(request):
     return render(request, "html/register.html")
+
+def pokemon_view(request):
+    return render(request, "html/pokeapi.html")

@@ -13,6 +13,7 @@ urlpatterns = [
     path("galerie/", views.galerie, name="galerie"),
     path("login/", views.login_view, name="login"),
     path("register/", views.register_view, name="register"),
+    path("pokemon/", views.pokemon_view, name="pokemon"),
 ]
 
 if settings.DEBUG:
