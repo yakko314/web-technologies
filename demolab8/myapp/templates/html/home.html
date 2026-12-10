@@ -41,6 +41,21 @@
 					<a href="#" class="btn">Vezi mai mult</a>
 				</div>
 			</section>
+			<section>
+				<h2>Reviews</h2>
+				<ul>
+					{% for review in reviews %}
+					<li class="review">
+						<p><strong>{{ review.email }}</strong> ({{ review.date }})</p>
+						<p>Rating: {{ review.rating }}</p>
+						<p>{{ review.comment }}</p>
+						<a href="{% url 'update_review' review.id %}">Update</a>
+						<a href="{% url 'delete_review' review.id %}">Delete</a>
+					</li>
+					{% endfor %}
+				</ul>
+				<a href="{% url 'submit_review' %}">Leave a Review</a>
+			</section>
 		</main>
 		<footer>
 			<div class="container">

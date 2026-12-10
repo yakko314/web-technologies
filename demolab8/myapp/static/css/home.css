@@ -17,6 +17,7 @@ header {
     color:white;
     padding:15px;
 }
+
 header nav {
 display: flex;
 justify-content: center;
@@ -50,6 +51,15 @@ color: black;
 margin-bottom: 20px;
 font-size: 15px;
 line-height: 2px;
+}
+
+.review{
+    border:5px black ridge;
+    background-color:lightgray;
+    margin:10px;
+    width:500px;
+    overflow-wrap:break-word;
+    height:auto;
 }
 .btn {
 display: inline-block;

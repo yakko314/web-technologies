@@ -1,0 +1,43 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ro">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Home</title>
+		<!-- <link rel="stylesheet" href="{% static 'css/style.css' %}"> -->
+		<link rel="stylesheet" href="{% static 'css/home.css' %}">
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<h1>Comunitatea de Tehnologii Web 2025 </h1>
+				<nav>
+					<a href="{% url 'home' %}">Acasă</a>
+					<a href="#">Tehnologii</a>
+					<a href="{% url 'universities' %}">Facultati</a>
+					<a href="{% url 'chatbot' %}">Chatbot</a>
+					<a href="{% url 'galerie' %}">Galerie</a>
+					<a href="{% url 'login' %}">Logout</a>
+				</nav>
+			</div>
+		</header>
+		<main class="container">
+            <h1>Delete Review</h1>
+            <p>Are you sure you want to delete the review by {{ review.email }}?</p>
+            <form method="post">
+                {% csrf_token %}
+                <button type="submit">Delete</button>
+            </form>
+            <a href="{% url 'home' %}">Cancel</a>
+		</main>
+		<footer>
+			<div class="container">
+				<p>&copy; 2025 Comunitatea de Tehnologii Web</p>
+				<p>
+					<a href="...">Universitatea de Vest din Timișoara</a> | <a href="...">Facultatea de Informatică</a>
+				</p>
+			</div>
+		</footer>
+	</body>
+</html> 
