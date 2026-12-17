@@ -37,6 +37,10 @@ def delete_review(request, review_id):
         return redirect('home')
     return render(request, 'html/delete_review.html', {'review': review})
 
+def post_detail(request, post_id):
+    post = get_object_or_404(Post, pk=post_id)
+    return render(request, './html/post_detail.html', {'post': post})
+    
 def loadingscreen(request):
     return render(request, "./html/loading.html");
 

@@ -1,0 +1,13 @@
+body{
+    background-color:aquamarine;
+}
+
+.container{
+    background-color:yellowgreen;
+    width:1000px;
+    overflow-wrap:break-word;
+}
+
+img{
+    height:500px;
+}

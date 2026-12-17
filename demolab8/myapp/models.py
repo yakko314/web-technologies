@@ -3,8 +3,10 @@ from django.db import models
 # Create your models here.
 class Post(models.Model):
     title = models.CharField(max_length=200)
-    content = models.TextField()
-    date_posted = models.DateTimeField(auto_now_add=True)
+    content = models.TextField(max_length=3000)
+    image = models.ImageField(upload_to='static/', null=True)
+    post_date = models.DateTimeField(auto_now_add=True)
+    more_details_for_the_dedicated_page = models.TextField(max_length=1000,default=' ')
 
 class Review(models.Model):
     email = models.EmailField()
